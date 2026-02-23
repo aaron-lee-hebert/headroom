@@ -1,0 +1,14 @@
+{
+  "$schema": "https://raw.githubusercontent.com/nicegui/nicegui/master/.schemas/tauri-v2/capability.json",
+  "identifier": "default",
+  "description": "Default capabilities for Headroom",
+  "windows": ["main"],
+  "permissions": [
+    "core:default",
+    "core:window:allow-set-always-on-top",
+    "core:tray:default",
+    "store:default",
+    "notification:default",
+    "autostart:default"
+  ]
+}

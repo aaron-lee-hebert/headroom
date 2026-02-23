@@ -1,0 +1,1 @@
+{"default":{"identifier":"default","description":"Default capabilities for Headroom","local":true,"windows":["main"],"permissions":["core:default","core:window:allow-set-always-on-top","core:tray:default","store:default","notification:default","autostart:default"]}}
